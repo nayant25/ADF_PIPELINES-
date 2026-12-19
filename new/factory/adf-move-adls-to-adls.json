@@ -1,0 +1,16 @@
+{
+	"name": "adf-move-adls-to-adls",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9bd7400f-ee64-466c-81d0-91188a1b0e07",
+		"tenantId": "259b5e9a-5006-44cb-b413-f04e472658e6"
+	}
+}
